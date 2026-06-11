@@ -463,8 +463,6 @@ const Footer = () => (
   <li className="flex items-center gap-2">
     <Clock size={16} className="text-blue-400" />
     <span>24 Horas / 7 Dias</span>
-  </li>
-  <li>CNPJ: 66.406.128/0001-68</li>
 </ul>
 
 <p className="mt-4 text-gray-500 text-xs">
