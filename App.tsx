@@ -456,17 +456,20 @@ const Footer = () => (
           <li>Normas da ANVISA</li>
         </ul>
       </div>
-      <div>
- <h4 className="font-bold mb-6">Suporte</h4>
+<div>
+  <h4 className="font-bold mb-6">Suporte</h4>
 
-<ul className="space-y-4 text-gray-400 text-sm">
-  <li className="flex items-center gap-2">
-    <Clock size={16} className="text-blue-400" />
-    <span>24 Horas / 7 Dias</span>
-<p className="mt-4 text-gray-500 text-xs">
-  © {new Date().getFullYear()} LF Climatização.
-</p>
-      </div>
+  <ul className="space-y-4 text-gray-400 text-sm">
+    <li className="flex items-center gap-2">
+      <Clock size={16} className="text-blue-400" />
+      <span>24 Horas / 7 Dias</span>
+    </li>
+  </ul>
+
+  <p className="mt-4 text-gray-500 text-xs">
+    © {new Date().getFullYear()} LF Climatização.
+  </p>
+</div>
     </div>
   </footer>
 );
