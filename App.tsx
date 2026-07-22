@@ -179,7 +179,7 @@ const Hero = () => {
   return (
     <header id="home" className="relative h-screen flex items-center overflow-hidden">
       <div className="absolute inset-0 z-0">
-        <img src="https://images.unsplash.com/photo-1590424753062-3251ca961053?auto=format&fm=webp&q=75&w=2000" alt="Ar condicionado" className="w-full h-full object-cover" />
+        <img src="https://images.ctfassets.net/qfxflpv0atz9/6N4KqWuNHHgdJPCinhTlAW/70b5acd59b19347606011256f625a091/limpeza-de-ar-condicionado-aprenda-a-limpar-sozinho-capa.webp?fm=webp&q=90" alt="Ar condicionado" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 to-blue-900/40"></div>
       </div>
       <div className="container mx-auto px-4 relative z-10 text-white pt-24">
