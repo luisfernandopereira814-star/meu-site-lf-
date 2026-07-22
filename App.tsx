@@ -179,7 +179,7 @@ const Hero = () => {
   return (
     <header id="home" className="relative h-screen flex items-center overflow-hidden">
       <div className="absolute inset-0 z-0">
-        <img src="https://images.ctfassets.net/qfxflpv0atz9/6N4KqWuNHHgdJPCinhTlAW/70b5acd59b19347606011256f625a091/limpeza-de-ar-condicionado-aprenda-a-limpar-sozinho-capa.webp?fm=webp&q=90" alt="Ar condicionado" className="w-full h-full object-cover" />
+        <img src="https://images.unsplash.com/photo-1590424753062-3251ca961053?auto=format&fm=webp&q=75&w=2000" alt="Ar condicionado" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 to-blue-900/40"></div>
       </div>
       <div className="container mx-auto px-4 relative z-10 text-white pt-24">
@@ -223,7 +223,7 @@ const About = () => (
     <div className="container mx-auto px-4 md:px-6">
       <div className="flex flex-col lg:flex-row items-center gap-16">
         <div className="lg:w-1/2 relative">
-          <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fm=webp&q=75&w=1200" alt="Técnico" className="rounded-3xl shadow-2xl border dark:border-slate-800/30" />
+          <img src="https://images.ctfassets.net/qfxflpv0atz9/6N4KqWuNHHgdJPCinhTlAW/70b5acd59b19347606011256f625a091/limpeza-de-ar-condicionado-aprenda-a-limpar-sozinho-capa.webp?fm=webp&q=90" alt="Técnico" className="rounded-3xl shadow-2xl border dark:border-slate-800/30" />
           <div className="absolute -bottom-8 -right-8 w-64 h-64 bg-blue-100/50 dark:bg-blue-900/10 rounded-3xl -z-10"></div>
         </div>
         <div className="lg:w-1/2">
